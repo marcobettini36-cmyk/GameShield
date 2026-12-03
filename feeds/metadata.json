@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T22:52:47.169798+00:00",
-  "count": 702218,
-  "sha256": "a3534bf2c0e8ec9f386bd1f4167492c105fa86d1f45f4c69fa568cc704f4abea",
+  "generated_at": "2026-12-03T04:00:46.560740+00:00",
+  "count": 691927,
+  "sha256": "19b96c99da0b1d686cd5e2944e91e9dfb559d7c49a1afbb9f75d74431d25446c",
   "sources": {
     "adm-authorized": {
       "count": 52,
@@ -12,8 +12,8 @@
       "sha256": "0b17e9e83c13c1fc45f5171cfbe3ffe94b4dc1996bffd09c35b3f8be39a17561"
     },
     "hagezi": {
-      "count": 693742,
-      "sha256": "29771bc7fe80a7a1c2f0ce3132c83226c2f883ce16a282eb496f812ee52f6e63"
+      "count": 683245,
+      "sha256": "50aecb62a83ee51fc717ec55cc2eb83195cde773c54910779f042307256536e9"
     }
   },
   "warnings": []
